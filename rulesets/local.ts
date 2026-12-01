@@ -53,5 +53,5 @@ export const domestic = defineRuleset('domestic', {
 
 export const fakeipFilter = defineRuleset('fakeip_filter', {
   sources: [meta('private'), shellCrashFakeip],
-  add: { domain: ['+.516200.xyz', '+.homelab', '+.oevery.me'] },
+  add: { domain: ['+.516200.xyz', '+.homelab', '+.oevery.me', '+.v2.argotunnel.com'] },
 })
