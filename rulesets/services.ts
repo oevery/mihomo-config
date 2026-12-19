@@ -47,6 +47,7 @@ export const globalMedia = defineRuleset('global_media', {
     // 补充 Hulu 日本服务和专属 CDN，不引入 blackmatrix GlobalMedia 聚合。
     blackmatrix('Hulu/Hulu'),
   ],
+  add: { domain: ['+.bigo.sg', '+.bigo.tv', '+.bigolive.tv'] },
 })
 
 export const telegram = defineRuleset('telegram', {

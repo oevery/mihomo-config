@@ -37,6 +37,8 @@ export const domestic = defineRuleset('domestic', {
   policy: '国内',
   noResolve: false,
   sources: [meta('cn'), meta('cn', 'ipcidr')],
+  // BIGO LIVE 走国外媒体，同时排除国内 DNS 匹配。
+  remove: { domain: ['+.bigo.sg', '+.bigo.tv', '+.bigolive.tv'] },
   add: {
     domain: [
       '+.516200.xyz',
