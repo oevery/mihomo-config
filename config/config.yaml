@@ -132,12 +132,12 @@ proxy-groups:
   - { name: 测速, <<: *preferred_direct }
   - { name: 国内, type: select, proxies: [直连, 代理] }
 
-  # 手选地区，地区内按节点顺序故障切换。
-  - { name: 香港, <<: *fallback_nodes, filter: *hk }
-  - { name: 新加坡, <<: *fallback_nodes, filter: *singapore }
-  - { name: 台湾, <<: *fallback_nodes, filter: *taiwan }
-  - { name: 日本, <<: *fallback_nodes, filter: *japan }
-  - { name: 美国, <<: *fallback_nodes, filter: *us }
+  # 地区组默认手选节点，引用 fallback_nodes 可启用地区内故障转移。
+  - { name: 香港, <<: *select_nodes, filter: *hk }
+  - { name: 新加坡, <<: *select_nodes, filter: *singapore }
+  - { name: 台湾, <<: *select_nodes, filter: *taiwan }
+  - { name: 日本, <<: *select_nodes, filter: *japan }
+  - { name: 美国, <<: *select_nodes, filter: *us }
   - { name: 其他区域, <<: *select_nodes, filter: *other }
   - { name: 全部节点, <<: *select_nodes }
 
